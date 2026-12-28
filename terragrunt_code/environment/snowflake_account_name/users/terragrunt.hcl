@@ -63,7 +63,7 @@ inputs = {
       default_namespace       = "DB_DATA.PROD"
       network_policy          = "CORPORATE_VPN_ONLY"
       comment                 = "Example service account (pipelines)"
-      rsa_public_key          = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArSLIeQeToXiKeza8EAE+O46/4qAK6WnNE1gqbkQbwF9LWi/6uoTxNpY/DGNbM2Qbzr1RQO7CZb3CsklGh39ry2HOTXnRAQRXiiVQgNlson9twYU9mgpVjWO9j1kK1BQdLwp//QuYoywU+Mrm32xACiUoX1TX8hz54PcjAX92RRQ+IrCTY42THTBycUu95thf3uXKSHlmy6xzdLXdFeU2Yebf73OpmBeCfHDDGYNiDOLgZnay/JfVQAKQwuwSHWCxAcgt7etZ9QJqfAhMOT4q4AB7f4C5vgAEUq4xhhPELdCa42vT6KC7WnbLGvu6Govv1sL0yK54Wk+ePflx2MXW1wIDAQAB"
+      rsa_public_key          = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBC..."
 
       # Null placeholders for the person-only fields
       rsa_public_key_2 = null
